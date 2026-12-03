@@ -1,0 +1,9 @@
+Package: com.romastudio.flowbar
+Name: FlowBar
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Material You-inspired Control Center styling for iOS.
+Maintainer: Roma studio
+Author: Roma studio
+Section: Tweaks
+Depends: mobilesubstrate
